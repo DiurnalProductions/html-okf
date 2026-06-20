@@ -1,0 +1,8 @@
+{
+  "id": "html-okf",
+  "name": "HTML Knowledge Pack",
+  "version": "0.1",
+  "description": "OKF knowledge base for HTML (semantic document structure, DOM model, accessibility, forms, metadata)",
+  "entry": "index.md",
+  "tags": ["html", "web", "dom", "semantic", "frontend"]
+}
