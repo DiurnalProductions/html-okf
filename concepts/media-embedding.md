@@ -1,18 +1,17 @@
 ---
-id: html.media-embedding
-type: concept
+type: Concept
 title: Media Embedding
-description: Embedding external resources — images, audio, video, documents — as nodes in the HTML document tree.
+description: "Embedding external resources — images, audio, video, documents — as nodes in the HTML document tree."
 tags: [html, media, embedding, resources]
 prerequisites:
-  - html.inline-vs-block
-  - html.element-hierarchy
+  - concepts/inline-vs-block
+  - concepts/element-hierarchy
 related:
-  - html.images
-  - html.audio-video
-  - html.iframes
-  - html.media-accessibility
-resource: https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding
+  - concepts/images
+  - concepts/audio-video
+  - concepts/iframes
+  - concepts/media-accessibility
+resource: "https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding"
 timestamp: 2026-01-01
 ---
 

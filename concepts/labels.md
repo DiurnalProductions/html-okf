@@ -1,16 +1,15 @@
 ---
-id: html.labels
-type: concept
+type: Concept
 title: Labels
-description: The label element and accessible name binding — associating human-readable names with form controls in the tree.
+description: "The label element and accessible name binding — associating human-readable names with form controls in the tree."
 tags: [html, forms, labels, accessibility, a11y]
 prerequisites:
-  - html.inputs
-  - html.forms
+  - concepts/inputs
+  - concepts/forms
 related:
-  - html.validation
-  - html.semantic-mapping-assistive-tech
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label
+  - concepts/validation
+  - concepts/semantic-mapping-assistive-tech
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/label"
 timestamp: 2026-01-01
 ---
 

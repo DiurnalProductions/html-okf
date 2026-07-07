@@ -1,17 +1,16 @@
 ---
-id: html.element-hierarchy
-type: concept
+type: Concept
 title: Element Hierarchy
-description: Parent-child relationships, content models, and the categorical organization of HTML elements in the document tree.
+description: "Parent-child relationships, content models, and the categorical organization of HTML elements in the document tree."
 tags: [html, hierarchy, elements, content-model]
 prerequisites:
-  - html.parsing-nesting-rules
-  - html.dom-tree
+  - concepts/parsing-nesting-rules
+  - concepts/dom-tree
 related:
-  - html.semantic-html
-  - html.inline-vs-block
-  - html.paragraphs
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories
+  - concepts/semantic-html
+  - concepts/inline-vs-block
+  - concepts/paragraphs
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Content_categories"
 timestamp: 2026-01-01
 ---
 

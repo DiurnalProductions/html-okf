@@ -1,15 +1,14 @@
 ---
-id: html.meaning-vs-presentation
-type: concept
+type: Concept
 title: Meaning vs Presentation
-description: HTML conveys structure and meaning; CSS conveys appearance. Presentation must not be encoded in markup choices.
+description: "HTML conveys structure and meaning; CSS conveys appearance. Presentation must not be encoded in markup choices."
 tags: [html, semantic, css, separation-of-concerns]
 prerequisites:
-  - html.semantic-html
+  - concepts/semantic-html
 related:
-  - html.document-outline
-  - html.headings-system
-resource: https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure
+  - concepts/document-outline
+  - concepts/headings-system
+resource: "https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure"
 timestamp: 2026-01-01
 ---
 

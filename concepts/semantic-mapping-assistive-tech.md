@@ -1,17 +1,16 @@
 ---
-id: html.semantic-mapping-assistive-tech
-type: concept
+type: Concept
 title: Semantic Mapping to Assistive Technologies
-description: How HTML semantics map to platform accessibility APIs — roles, accessible names, descriptions, and states exposed to screen readers and other AT.
+description: "How HTML semantics map to platform accessibility APIs — roles, accessible names, descriptions, and states exposed to screen readers and other AT."
 tags: [html, accessibility, a11y, screen-reader]
 prerequisites:
-  - html.accessibility-tree
-  - html.semantic-html
+  - concepts/accessibility-tree
+  - concepts/semantic-html
 related:
-  - html.labels
-  - html.aria-enhancement
-  - html.headings-system
-resource: https://developer.mozilla.org/en-US/docs/Learn/Accessibility/What_is_accessibility
+  - concepts/labels
+  - concepts/aria-enhancement
+  - concepts/headings-system
+resource: "https://developer.mozilla.org/en-US/docs/Learn/Accessibility/What_is_accessibility"
 timestamp: 2026-01-01
 ---
 

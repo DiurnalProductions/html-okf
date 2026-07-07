@@ -1,17 +1,16 @@
 ---
-id: html.validation
-type: concept
+type: Concept
 title: Validation
-description: HTML constraint validation — required fields, types, patterns, and browser-native error handling before form submission.
+description: "HTML constraint validation — required fields, types, patterns, and browser-native error handling before form submission."
 tags: [html, forms, validation, constraints]
 prerequisites:
-  - html.inputs
-  - html.labels
-  - html.form-submission
+  - concepts/inputs
+  - concepts/labels
+  - concepts/form-submission
 related:
-  - html.forms
-  - html.aria-enhancement
-resource: https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation
+  - concepts/forms
+  - concepts/aria-enhancement
+resource: "https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation"
 timestamp: 2026-01-01
 ---
 

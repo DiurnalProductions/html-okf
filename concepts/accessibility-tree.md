@@ -1,17 +1,16 @@
 ---
-id: html.accessibility-tree
-type: concept
+type: Concept
 title: Accessibility Tree
-description: The parallel semantic tree derived from the DOM — exposing roles, names, and states to assistive technologies.
+description: "The parallel semantic tree derived from the DOM — exposing roles, names, and states to assistive technologies."
 tags: [html, accessibility, a11y, assistive-technology]
 prerequisites:
-  - html.dom-tree
-  - html.semantic-html
+  - concepts/dom-tree
+  - concepts/semantic-html
 related:
-  - html.semantic-mapping-assistive-tech
-  - html.aria-enhancement
-  - html.media-accessibility
-resource: https://developer.mozilla.org/en-US/docs/Glossary/Accessibility_tree
+  - concepts/semantic-mapping-assistive-tech
+  - concepts/aria-enhancement
+  - concepts/media-accessibility
+resource: "https://developer.mozilla.org/en-US/docs/Glossary/Accessibility_tree"
 timestamp: 2026-01-01
 ---
 

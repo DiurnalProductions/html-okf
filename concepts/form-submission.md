@@ -1,16 +1,15 @@
 ---
-id: html.form-submission
-type: concept
+type: Concept
 title: Form Submission Model
-description: How browsers collect named controls from the form tree and encode data for HTTP submission — conceptually, without implementation APIs.
+description: "How browsers collect named controls from the form tree and encode data for HTTP submission — conceptually, without implementation APIs."
 tags: [html, forms, submission, http]
 prerequisites:
-  - html.forms
-  - html.inputs
+  - concepts/forms
+  - concepts/inputs
 related:
-  - html.validation
-  - html.inputs
-resource: https://developer.mozilla.org/en-US/docs/Learn/Forms/Sending_and_retrieving_form_data
+  - concepts/validation
+  - concepts/inputs
+resource: "https://developer.mozilla.org/en-US/docs/Learn/Forms/Sending_and_retrieving_form_data"
 timestamp: 2026-01-01
 ---
 

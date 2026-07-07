@@ -1,17 +1,16 @@
 ---
-id: html.document-outline
-type: concept
+type: Concept
 title: Document Outline
-description: The logical heading hierarchy that structures a document for navigation, assistive technologies, and machine-readable page maps.
+description: "The logical heading hierarchy that structures a document for navigation, assistive technologies, and machine-readable page maps."
 tags: [html, outline, headings, structure]
 prerequisites:
-  - html.semantic-html
-  - html.element-hierarchy
+  - concepts/semantic-html
+  - concepts/element-hierarchy
 related:
-  - html.headings-system
-  - html.content-organization
-  - html.sections-articles-navigation
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements
+  - concepts/headings-system
+  - concepts/content-organization
+  - concepts/sections-articles-navigation
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements"
 timestamp: 2026-01-01
 ---
 

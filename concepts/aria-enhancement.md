@@ -1,16 +1,15 @@
 ---
-id: html.aria-enhancement
-type: concept
+type: Concept
 title: ARIA as Enhancement Layer
-description: Accessible Rich Internet Applications attributes — enhancing the accessibility tree when native HTML semantics are insufficient, never replacing them.
+description: "Accessible Rich Internet Applications attributes — enhancing the accessibility tree when native HTML semantics are insufficient, never replacing them."
 tags: [html, accessibility, aria, a11y]
 prerequisites:
-  - html.semantic-mapping-assistive-tech
+  - concepts/semantic-mapping-assistive-tech
 related:
-  - html.accessibility-tree
-  - html.validation
-  - html.semantic-html
-resource: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA
+  - concepts/accessibility-tree
+  - concepts/validation
+  - concepts/semantic-html
+resource: "https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA"
 timestamp: 2026-01-01
 ---
 

@@ -1,16 +1,15 @@
 ---
-id: html.headings-system
-type: concept
+type: Concept
 title: Headings System
-description: The h1–h6 heading elements that define hierarchical section titles and drive the document outline.
+description: "The h1–h6 heading elements that define hierarchical section titles and drive the document outline."
 tags: [html, headings, outline, hierarchy]
 prerequisites:
-  - html.content-organization
-  - html.document-outline
+  - concepts/content-organization
+  - concepts/document-outline
 related:
-  - html.sections-articles-navigation
-  - html.meaning-vs-presentation
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements
+  - concepts/sections-articles-navigation
+  - concepts/meaning-vs-presentation
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/Heading_Elements"
 timestamp: 2026-01-01
 ---
 

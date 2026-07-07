@@ -1,16 +1,15 @@
 ---
-id: html.head-element
-type: concept
+type: Concept
 title: Head Element
-description: The head element as the metadata branch of the document tree — title, charset, stylesheets, scripts, and machine-readable properties.
+description: "The head element as the metadata branch of the document tree — title, charset, stylesheets, scripts, and machine-readable properties."
 tags: [html, metadata, head]
 prerequisites:
-  - html.document-structure
+  - concepts/document-structure
 related:
-  - html.meta-tags
-  - html.link-relations
-  - html.seo-structure
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head
+  - concepts/meta-tags
+  - concepts/link-relations
+  - concepts/seo-structure
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head"
 timestamp: 2026-01-01
 ---
 

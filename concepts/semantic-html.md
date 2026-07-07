@@ -1,17 +1,16 @@
 ---
-id: html.semantic-html
-type: concept
+type: Concept
 title: Semantic HTML
-description: Using HTML elements for their inherent meaning so structure communicates purpose to browsers, search engines, and assistive technologies.
+description: "Using HTML elements for their inherent meaning so structure communicates purpose to browsers, search engines, and assistive technologies."
 tags: [html, semantic, accessibility, meaning]
 prerequisites:
-  - html.document-structure
-  - html.element-hierarchy
+  - concepts/document-structure
+  - concepts/element-hierarchy
 related:
-  - html.meaning-vs-presentation
-  - html.document-outline
-  - html.content-organization
-resource: https://developer.mozilla.org/en-US/docs/Glossary/Semantics
+  - concepts/meaning-vs-presentation
+  - concepts/document-outline
+  - concepts/content-organization
+resource: "https://developer.mozilla.org/en-US/docs/Glossary/Semantics"
 timestamp: 2026-01-01
 ---
 

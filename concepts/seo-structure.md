@@ -1,17 +1,16 @@
 ---
-id: html.seo-structure
-type: concept
+type: Concept
 title: SEO Structure
-description: HTML markup patterns that support search engine discoverability — titles, descriptions, headings, landmarks, and canonical structure.
+description: "HTML markup patterns that support search engine discoverability — titles, descriptions, headings, landmarks, and canonical structure."
 tags: [html, seo, metadata, discoverability]
 prerequisites:
-  - html.meta-tags
-  - html.link-relations
-  - html.content-organization
+  - concepts/meta-tags
+  - concepts/link-relations
+  - concepts/content-organization
 related:
-  - html.headings-system
-  - html.semantic-html
-resource: https://developer.mozilla.org/en-US/docs/Glossary/SEO
+  - concepts/headings-system
+  - concepts/semantic-html
+resource: "https://developer.mozilla.org/en-US/docs/Glossary/SEO"
 timestamp: 2026-01-01
 ---
 

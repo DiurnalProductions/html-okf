@@ -1,15 +1,14 @@
 ---
-id: html.meta-tags
-type: concept
+type: Concept
 title: Meta Tags
-description: The meta element for document-level name-value metadata — charset, viewport, description, and social sharing properties.
+description: "The meta element for document-level name-value metadata — charset, viewport, description, and social sharing properties."
 tags: [html, metadata, meta, seo]
 prerequisites:
-  - html.head-element
+  - concepts/head-element
 related:
-  - html.seo-structure
-  - html.link-relations
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
+  - concepts/seo-structure
+  - concepts/link-relations
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta"
 timestamp: 2026-01-01
 ---
 

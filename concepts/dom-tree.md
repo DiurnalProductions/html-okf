@@ -1,16 +1,15 @@
 ---
-id: html.dom-tree
-type: concept
+type: Concept
 title: DOM Tree
-description: The structural document model — a hierarchical tree of nodes representing an HTML document after parsing.
+description: "The structural document model — a hierarchical tree of nodes representing an HTML document after parsing."
 tags: [html, dom, document-model, tree]
 prerequisites:
-  - html.document-structure
+  - concepts/document-structure
 related:
-  - html.parsing-nesting-rules
-  - html.element-hierarchy
-  - html.accessibility-tree
-resource: https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model
+  - concepts/parsing-nesting-rules
+  - concepts/element-hierarchy
+  - concepts/accessibility-tree
+resource: "https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model"
 timestamp: 2026-01-01
 ---
 

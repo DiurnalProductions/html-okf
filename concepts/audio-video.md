@@ -1,15 +1,14 @@
 ---
-id: html.audio-video
-type: concept
+type: Concept
 title: Audio and Video
-description: Native audio and video elements for embedding time-based media with tracks, controls, and fallback content.
+description: "Native audio and video elements for embedding time-based media with tracks, controls, and fallback content."
 tags: [html, audio, video, multimedia]
 prerequisites:
-  - html.media-embedding
+  - concepts/media-embedding
 related:
-  - html.media-accessibility
-  - html.images
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video
+  - concepts/media-accessibility
+  - concepts/images
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video"
 timestamp: 2026-01-01
 ---
 

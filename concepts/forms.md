@@ -1,17 +1,16 @@
 ---
-id: html.forms
-type: concept
+type: Concept
 title: Forms
-description: The form element as a structured interaction system — grouping controls, defining submission endpoints, and encoding user input.
+description: "The form element as a structured interaction system — grouping controls, defining submission endpoints, and encoding user input."
 tags: [html, forms, interaction, submission]
 prerequisites:
-  - html.document-structure
-  - html.element-hierarchy
+  - concepts/document-structure
+  - concepts/element-hierarchy
 related:
-  - html.inputs
-  - html.labels
-  - html.form-submission
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form
+  - concepts/inputs
+  - concepts/labels
+  - concepts/form-submission
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form"
 timestamp: 2026-01-01
 ---
 

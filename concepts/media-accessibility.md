@@ -1,17 +1,16 @@
 ---
-id: html.media-accessibility
-type: concept
+type: Concept
 title: Media Accessibility
-description: Accessible patterns for embedded media — alternative text, captions, transcripts, and descriptive naming in the document tree.
+description: "Accessible patterns for embedded media — alternative text, captions, transcripts, and descriptive naming in the document tree."
 tags: [html, accessibility, media, a11y]
 prerequisites:
-  - html.media-embedding
-  - html.accessibility-tree
+  - concepts/media-embedding
+  - concepts/accessibility-tree
 related:
-  - html.images
-  - html.audio-video
-  - html.semantic-mapping-assistive-tech
-resource: https://developer.mozilla.org/en-US/docs/Learn/Accessibility/Multimedia
+  - concepts/images
+  - concepts/audio-video
+  - concepts/semantic-mapping-assistive-tech
+resource: "https://developer.mozilla.org/en-US/docs/Learn/Accessibility/Multimedia"
 timestamp: 2026-01-01
 ---
 

@@ -1,15 +1,14 @@
 ---
-id: html.images
-type: concept
+type: Concept
 title: Images
 description: The img and picture elements for embedding raster and vector images with alternative text and responsive sources.
 tags: [html, images, img, alt, responsive]
 prerequisites:
-  - html.media-embedding
+  - concepts/media-embedding
 related:
-  - html.media-accessibility
-  - html.media-embedding
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img
+  - concepts/media-accessibility
+  - concepts/media-embedding
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img"
 timestamp: 2026-01-01
 ---
 

@@ -1,17 +1,16 @@
 ---
-id: html.inline-vs-block
-type: concept
+type: Concept
 title: Inline vs Block Elements
-description: Flow content categories — block-level containers versus phrasing (inline) content within the HTML content model.
+description: "Flow content categories — block-level containers versus phrasing (inline) content within the HTML content model."
 tags: [html, inline, block, flow-content, phrasing]
 prerequisites:
-  - html.element-hierarchy
-  - html.paragraphs
+  - concepts/element-hierarchy
+  - concepts/paragraphs
 related:
-  - html.links-anchors
-  - html.media-embedding
-  - html.parsing-nesting-rules
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elements
+  - concepts/links-anchors
+  - concepts/media-embedding
+  - concepts/parsing-nesting-rules
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Inline_elements"
 timestamp: 2026-01-01
 ---
 

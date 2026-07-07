@@ -1,15 +1,14 @@
 ---
-id: html.paragraphs
-type: concept
+type: Concept
 title: Paragraphs
 description: The p element as the fundamental block-level container for textual flow content in the document tree.
 tags: [html, text, paragraphs, flow-content]
 prerequisites:
-  - html.element-hierarchy
+  - concepts/element-hierarchy
 related:
-  - html.inline-vs-block
-  - html.links-anchors
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p
+  - concepts/inline-vs-block
+  - concepts/links-anchors
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p"
 timestamp: 2026-01-01
 ---
 

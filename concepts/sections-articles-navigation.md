@@ -1,16 +1,15 @@
 ---
-id: html.sections-articles-navigation
-type: concept
-title: Sections, Articles, and Navigation
-description: Sectioning and landmark elements — section, article, nav, aside, header, footer — for structuring page regions in the DOM tree.
+type: Concept
+title: "Sections, Articles, and Navigation"
+description: "Sectioning and landmark elements — section, article, nav, aside, header, footer — for structuring page regions in the DOM tree."
 tags: [html, sectioning, landmarks, nav, article]
 prerequisites:
-  - html.headings-system
-  - html.content-organization
+  - concepts/headings-system
+  - concepts/content-organization
 related:
-  - html.document-outline
-  - html.semantic-html
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section
+  - concepts/document-outline
+  - concepts/semantic-html
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section"
 timestamp: 2026-01-01
 ---
 

@@ -1,15 +1,14 @@
 ---
-id: html.iframes
-type: concept
+type: Concept
 title: Iframes
-description: The iframe element as a nested browsing context — embedding another HTML document tree inside the current page.
+description: "The iframe element as a nested browsing context — embedding another HTML document tree inside the current page."
 tags: [html, iframe, embedding, browsing-context]
 prerequisites:
-  - html.media-embedding
+  - concepts/media-embedding
 related:
-  - html.document-structure
-  - html.media-accessibility
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe
+  - concepts/document-structure
+  - concepts/media-accessibility
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe"
 timestamp: 2026-01-01
 ---
 

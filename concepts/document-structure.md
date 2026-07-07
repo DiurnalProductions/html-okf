@@ -1,15 +1,13 @@
 ---
-id: html.document-structure
-type: concept
+type: Concept
 title: HTML Document Structure
-description: The foundational skeleton of every HTML document — html, head, and body as the root of the document tree.
+description: "The foundational skeleton of every HTML document — html, head, and body as the root of the document tree."
 tags: [html, document-model, structure, fundamentals]
-prerequisites: []
 related:
-  - html.dom-tree
-  - html.head-element
-  - html.semantic-html
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/html
+  - concepts/dom-tree
+  - concepts/head-element
+  - concepts/semantic-html
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/html"
 timestamp: 2026-01-01
 ---
 

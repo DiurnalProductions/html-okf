@@ -1,3 +1,12 @@
+---
+okf_version: "0.1"
+id: html-okf
+name: HTML Knowledge Pack
+version: "0.1"
+description: "OKF knowledge base for HTML (semantic document structure, DOM model, accessibility, forms, metadata)"
+tags: [html, web, dom, semantic, frontend]
+---
+
 # HTML Knowledge Pack
 
 HTML is the foundational document system of the web. Every page, application shell, and email template ultimately begins as an HTML document: a hierarchical tree of elements that browsers parse into a live document model before CSS or JavaScript run. This knowledge pack teaches HTML as **structure and meaning**, not as a styling or programming language.

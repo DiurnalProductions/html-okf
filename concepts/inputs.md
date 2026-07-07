@@ -1,16 +1,15 @@
 ---
-id: html.inputs
-type: concept
+type: Concept
 title: Input Elements
-description: Form controls — input, textarea, select, button — as interactive leaf and branch nodes in the form subtree.
+description: "Form controls — input, textarea, select, button — as interactive leaf and branch nodes in the form subtree."
 tags: [html, forms, input, controls]
 prerequisites:
-  - html.forms
+  - concepts/forms
 related:
-  - html.labels
-  - html.validation
-  - html.form-submission
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input
+  - concepts/labels
+  - concepts/validation
+  - concepts/form-submission
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input"
 timestamp: 2026-01-01
 ---
 

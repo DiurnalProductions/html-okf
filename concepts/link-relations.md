@@ -1,16 +1,15 @@
 ---
-id: html.link-relations
-type: concept
+type: Concept
 title: Link Relations
-description: The link element and rel attribute — connecting the document tree to external resources, stylesheets, icons, and semantic relationships.
+description: "The link element and rel attribute — connecting the document tree to external resources, stylesheets, icons, and semantic relationships."
 tags: [html, metadata, link, rel]
 prerequisites:
-  - html.head-element
+  - concepts/head-element
 related:
-  - html.meta-tags
-  - html.links-anchors
-  - html.seo-structure
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
+  - concepts/meta-tags
+  - concepts/links-anchors
+  - concepts/seo-structure
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel"
 timestamp: 2026-01-01
 ---
 

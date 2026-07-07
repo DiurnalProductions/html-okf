@@ -1,16 +1,15 @@
 ---
-id: html.content-organization
-type: concept
+type: Concept
 title: Content Organization
-description: Principles for grouping, ordering, and hierarchically structuring page content within the DOM tree.
+description: "Principles for grouping, ordering, and hierarchically structuring page content within the DOM tree."
 tags: [html, organization, structure, grouping]
 prerequisites:
-  - html.semantic-html
+  - concepts/semantic-html
 related:
-  - html.headings-system
-  - html.sections-articles-navigation
-  - html.seo-structure
-resource: https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure
+  - concepts/headings-system
+  - concepts/sections-articles-navigation
+  - concepts/seo-structure
+resource: "https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure"
 timestamp: 2026-01-01
 ---
 

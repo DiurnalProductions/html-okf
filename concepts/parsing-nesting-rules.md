@@ -1,16 +1,15 @@
 ---
-id: html.parsing-nesting-rules
-type: concept
+type: Concept
 title: Parsing and Nesting Rules
-description: How browsers interpret HTML markup, enforce nesting constraints, and build the DOM tree from source text.
+description: "How browsers interpret HTML markup, enforce nesting constraints, and build the DOM tree from source text."
 tags: [html, parsing, nesting, dom]
 prerequisites:
-  - html.document-structure
-  - html.dom-tree
+  - concepts/document-structure
+  - concepts/dom-tree
 related:
-  - html.element-hierarchy
-  - html.inline-vs-block
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Guidelines/Creating_a_document
+  - concepts/element-hierarchy
+  - concepts/inline-vs-block
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Guidelines/Creating_a_document"
 timestamp: 2026-01-01
 ---
 

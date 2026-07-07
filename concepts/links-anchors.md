@@ -1,16 +1,15 @@
 ---
-id: html.links-anchors
-type: concept
+type: Concept
 title: Links and Anchors
-description: The a element for hypertext navigation — linking nodes in the document tree to URLs, fragments, and external resources.
+description: "The a element for hypertext navigation — linking nodes in the document tree to URLs, fragments, and external resources."
 tags: [html, links, anchors, hypertext, navigation]
 prerequisites:
-  - html.inline-vs-block
+  - concepts/inline-vs-block
 related:
-  - html.paragraphs
-  - html.link-relations
-  - html.semantic-html
-resource: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a
+  - concepts/paragraphs
+  - concepts/link-relations
+  - concepts/semantic-html
+resource: "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a"
 timestamp: 2026-01-01
 ---
 
